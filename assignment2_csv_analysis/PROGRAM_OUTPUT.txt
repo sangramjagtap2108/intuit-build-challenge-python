@@ -1,0 +1,177 @@
+================================================================================
+CSV SALES DATA ANALYSIS - Functional Programming Approach
+================================================================================
+
+Checking data validation...
+✓ All data passed validation
+
+Loading data from data/sales_data.csv...
+✓ Loaded 1000 valid sales records
+
+================================================================================
+  REGIONAL ANALYSIS
+================================================================================
+
+1. Revenue by Region:
+   East            $1,807,157.82
+   West            $1,741,516.46
+   South           $1,740,483.59
+   North           $1,717,774.41
+
+2. Average Unit Price Per Region:
+   East            $790.28
+   North           $752.34
+   South           $764.53
+   West            $759.20
+
+3. Average Order Value Per Region:
+   West            $7,286.68
+   East            $7,171.26
+   North           $6,843.72
+   South           $6,746.06
+
+4. Order Counts by Region:
+   South           258 orders
+   East            252 orders
+   North           251 orders
+   West            239 orders
+
+5. Total Discount Per Region:
+   East            $354,692.42
+   South           $313,137.01
+   West            $308,819.65
+   North           $303,672.97
+
+================================================================================
+  PRODUCT ANALYSIS
+================================================================================
+
+1. Top Revenue Products:
+   Amazon Echo                    $424,071.44
+   Bose SoundLink                 $420,419.14
+   Canon EOS M50                  $559,377.95
+   Dell XPS 13                    $447,892.23
+   Fitbit Versa                   $446,297.10
+
+2. Top Units Sold:
+   Google Pixel 7                 849 units
+   Dell XPS 13                    775 units
+   Canon EOS M50                  766 units
+   Fitbit Versa                   766 units
+   Logitech MX Master 3           760 units
+
+3. High-Performing Products (Revenue > $5,000.00):
+   • Amazon Echo
+   • Bose SoundLink
+   • Canon EOS M50
+   • Dell XPS 13
+   • Fitbit Versa
+   • Google Pixel 7
+   • Logitech MX Master 3
+   • MacBook Pro
+   • Microsoft Surface Pro
+   • Nikon D3500
+   Total: 15 products
+
+4. Top 5 Products by Revenue:
+   1. Google Pixel 7                 $560,394.67
+   2. Canon EOS M50                  $559,377.95
+   3. Sony WH-1000XM5                $554,419.80
+   4. Microsoft Surface Pro          $529,112.08
+   5. Logitech MX Master 3           $485,643.42
+
+================================================================================
+  TEMPORAL ANALYSIS
+================================================================================
+
+1. Total Sales Per Year:
+   2023: $7,006,932.28
+
+2. Monthly Sales for 2023:
+   Jan 2023: $652,942.09
+   Feb 2023: $524,613.88
+   Mar 2023: $494,476.00
+   Apr 2023: $478,014.83
+   May 2023: $661,552.55
+   Jun 2023: $528,318.98
+   Jul 2023: $595,743.59
+   Aug 2023: $649,169.34
+   Sep 2023: $573,514.77
+   Oct 2023: $564,897.15
+   Nov 2023: $661,400.60
+   Dec 2023: $622,288.50
+
+================================================================================
+  TOP PERFORMERS
+================================================================================
+
+1. Highest Revenue Product:
+   Google Pixel 7 - $560,394.67
+
+2. Highest Revenue Region:
+   East - $1,807,157.82
+
+================================================================================
+  COMPREHENSIVE REVENUE STATISTICS
+================================================================================
+
+Total Revenue:   $7,006,932.28
+Average Revenue: $7,006.93
+Minimum Revenue: $149.45
+Maximum Revenue: $27,131.57
+Order Count:     1,000
+
+================================================================================
+  PRODUCTS BY DISCOUNT LEVEL
+================================================================================
+
+No Discount:
+   • Amazon Echo
+   • Bose SoundLink
+   • Canon EOS M50
+   • Fitbit Versa
+   • Google Pixel 7
+   ... and 4 more
+
+Low Discount (1-10%):
+   • Amazon Echo
+   • Bose SoundLink
+   • Canon EOS M50
+   • Dell XPS 13
+   • Fitbit Versa
+   ... and 10 more
+
+Medium Discount (11-25%):
+   • Canon EOS M50
+   • Dell XPS 13
+   • Fitbit Versa
+   ... and 10 more
+
+Medium Discount (11-25%):
+   • Amazon Echo
+   • Fitbit Versa
+   ... and 10 more
+
+Medium Discount (11-25%):
+   • Amazon Echo
+   • Bose SoundLink
+   • Canon EOS M50
+   • Dell XPS 13
+   • Fitbit Versa
+   • Bose SoundLink
+   • Canon EOS M50
+   • Dell XPS 13
+   • Fitbit Versa
+   ... and 10 more
+
+High Discount (>25%):
+   • Amazon Echo
+   • Bose SoundLink
+   • Canon EOS M50
+   • Dell XPS 13
+   • Fitbit Versa
+   ... and 10 more
+
+================================================================================
+Analysis Complete!
+================================================================================

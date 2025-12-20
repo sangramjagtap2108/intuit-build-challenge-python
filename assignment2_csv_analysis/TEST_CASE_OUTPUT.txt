@@ -1,0 +1,308 @@
+================================================================================
+   DATA VALIDATION TESTS
+================================================================================
+
+test_invalid_date (test_data_loader.TestDataLoader.test_invalid_date)
+Test date validation with invalid format. ... 
+--------------------------------------------------------------------------------
+TEST: Invalid Date Format
+--------------------------------------------------------------------------------
+✓ PASSED: Invalid dates rejected correctly
+--------------------------------------------------------------------------------
+ok
+test_parse_row (test_data_loader.TestDataLoader.test_parse_row)
+Test row parsing with type conversion. ... 
+--------------------------------------------------------------------------------
+TEST: Row Parsing & Type Conversion
+--------------------------------------------------------------------------------
+✓ PASSED: Row parsed with correct types
+--------------------------------------------------------------------------------
+ok
+test_valid_date (test_data_loader.TestDataLoader.test_valid_date)
+Test date validation with valid format. ... 
+--------------------------------------------------------------------------------
+TEST: Valid Date Format
+--------------------------------------------------------------------------------
+✓ PASSED: Date validation working correctly
+--------------------------------------------------------------------------------
+ok
+test_validate_empty_order_id (test_data_loader.TestDataLoader.test_validate_empty_order_id)
+Test validation fails with empty OrderID. ...
+--------------------------------------------------------------------------------
+TEST: Empty OrderID Validation
+--------------------------------------------------------------------------------
+✓ PASSED: Empty OrderID rejected
+--------------------------------------------------------------------------------
+ok
+test_validate_invalid_quantity (test_data_loader.TestDataLoader.test_validate_invalid_quantity)
+Test validation fails with zero quantity. ...
+--------------------------------------------------------------------------------
+TEST: Zero Quantity Validation
+--------------------------------------------------------------------------------
+✓ PASSED: Zero quantity rejected
+--------------------------------------------------------------------------------
+ok
+test_validate_negative_unit_price (test_data_loader.TestDataLoader.test_validate_negative_unit_price)
+Test validation fails with negative unit price. ... === Test: Negative Price Validation ===
+✓ PASSED: Negative price rejected
+--------------------------------------------------------------------------------
+ok
+test_validate_valid_row (test_data_loader.TestDataLoader.test_validate_valid_row)
+Test validation of a valid row. ...
+--------------------------------------------------------------------------------
+TEST: Valid Row Validation
+--------------------------------------------------------------------------------
+✓ PASSED: Valid row accepted
+--------------------------------------------------------------------------------
+ok
+
+================================================================================
+   VALIDATION TESTS COMPLETED SUCCESSFULLY
+================================================================================
+
+
+================================================================================
+   FUNCTIONAL PROGRAMMING ANALYSIS TESTS
+================================================================================
+
+Loading test data from CSV...
+✓ Test data loaded: 1000 records
+================================================================================
+
+test_average_order_value_per_region (test_queries.TestQueries.test_average_order_value_per_region)
+Test average order value by region. ...
+--------------------------------------------------------------------------------
+TEST: Average Order Value Per Region
+--------------------------------------------------------------------------------
+  • East: $7,171.26
+  • North: $6,843.72
+  • South: $6,746.06
+  • West: $7,286.68
+
+✓ PASSED: Average order values calculated
+--------------------------------------------------------------------------------
+ok
+test_average_unit_price_per_region (test_queries.TestQueries.test_average_unit_price_per_region)
+Test average unit price by region. ...
+--------------------------------------------------------------------------------
+TEST: Average Unit Price Per Region
+--------------------------------------------------------------------------------
+  • East: $790.28
+  • North: $752.34
+  • South: $764.53
+  • West: $759.20
+
+✓ PASSED: Average unit prices calculated
+--------------------------------------------------------------------------------
+ok
+test_comprehensive_revenue_stats (test_queries.TestQueries.test_comprehensive_revenue_stats)
+Test comprehensive statistics calculation. ...
+--------------------------------------------------------------------------------
+TEST: Revenue Statistics
+--------------------------------------------------------------------------------
+  Order Count:     1,000
+  Minimum Revenue: $149.45
+  Maximum Revenue: $27,131.57
+  Average Revenue: $7,006.93
+  Total Revenue:   $7,006,932.28
+
+✓ PASSED: Statistics calculated correctly
+--------------------------------------------------------------------------------
+ok
+test_empty_data (test_queries.TestQueries.test_empty_data)
+Test functions with empty dataset. ...
+--------------------------------------------------------------------------------
+TEST: Empty Data Handling
+--------------------------------------------------------------------------------
+✓ PASSED: Empty data handled correctly
+--------------------------------------------------------------------------------
+ok
+test_highest_revenue_product (test_queries.TestQueries.test_highest_revenue_product)
+Test finding highest revenue product. ...
+--------------------------------------------------------------------------------
+TEST: Best Selling Product
+--------------------------------------------------------------------------------
+  Best Seller: Google Pixel 7
+  Revenue: $560,394.67
+
+✓ PASSED: Best selling product identified
+--------------------------------------------------------------------------------
+ok
+test_highest_revenue_region (test_queries.TestQueries.test_highest_revenue_region)
+Test finding highest revenue region. ...
+--------------------------------------------------------------------------------
+TEST: Top Revenue Region
+--------------------------------------------------------------------------------
+  Top Region: East
+  Revenue: $1,807,157.82
+
+✓ PASSED: Top region identified
+--------------------------------------------------------------------------------
+ok
+test_order_counts_by_region (test_queries.TestQueries.test_order_counts_by_region)
+Test order counting by region. ...
+--------------------------------------------------------------------------------
+TEST: Order Counts By Region
+--------------------------------------------------------------------------------
+  • East: 252 orders
+  • North: 251 orders
+  • South: 258 orders
+  • West: 239 orders
+
+✓ PASSED: Order counts calculated correctly
+--------------------------------------------------------------------------------
+ok
+test_products_above_threshold (test_queries.TestQueries.test_products_above_threshold)
+Test filtering products above threshold. ...
+--------------------------------------------------------------------------------
+TEST: High-Value Products (>$5000)
+--------------------------------------------------------------------------------
+Products above threshold: 15
+  • Amazon Echo
+  • Bose SoundLink
+  • Canon EOS M50
+  • Dell XPS 13
+  • Fitbit Versa
+  ... and 10 more
+
+✓ PASSED: High-value products filtered correctly
+--------------------------------------------------------------------------------
+ok
+test_products_by_discount_level (test_queries.TestQueries.test_products_by_discount_level)
+Test product categorization by discount level. ...
+--------------------------------------------------------------------------------
+TEST: Products By Discount Level
+--------------------------------------------------------------------------------
+  No Discount: 9 products
+    • Amazon Echo
+    • Bose SoundLink
+    • Canon EOS M50
+    ... and 6 more
+  Low Discount (1-10%): 15 products
+    • Amazon Echo
+    • Bose SoundLink
+    • Canon EOS M50
+    ... and 12 more
+  Medium Discount (11-25%): 15 products
+    • Amazon Echo
+    • Bose SoundLink
+    • Canon EOS M50
+    ... and 12 more
+  High Discount (>25%): 15 products
+    • Amazon Echo
+    • Bose SoundLink
+    • Canon EOS M50
+    ... and 12 more
+
+✓ PASSED: Products categorized by discount
+--------------------------------------------------------------------------------
+ok
+test_revenue_by_product (test_queries.TestQueries.test_revenue_by_product)
+Test revenue calculation by product. ...
+--------------------------------------------------------------------------------
+TEST: Total Sales Per Product
+--------------------------------------------------------------------------------
+Top 5 Products:
+  • Amazon Echo: $424,071.44
+  • Bose SoundLink: $420,419.14
+  • Canon EOS M50: $559,377.95
+  • Dell XPS 13: $447,892.23
+  • Fitbit Versa: $446,297.10
+
+✓ PASSED: 15 products analyzed
+--------------------------------------------------------------------------------
+ok
+test_revenue_by_region (test_queries.TestQueries.test_revenue_by_region)
+Test revenue calculation by region. ...
+--------------------------------------------------------------------------------
+TEST: Total Sales Per Region
+--------------------------------------------------------------------------------
+  • East: $1,807,157.82
+  • North: $1,717,774.41
+  • South: $1,740,483.59
+  • West: $1,741,516.46
+
+✓ PASSED: All regions present with valid totals
+--------------------------------------------------------------------------------
+ok
+test_top_n_products_by_revenue (test_queries.TestQueries.test_top_n_products_by_revenue)
+Test top N products selection. ...
+--------------------------------------------------------------------------------
+TEST: Top N Products
+--------------------------------------------------------------------------------
+Top 5 Products:
+  1. Google Pixel 7: $560,394.67
+  2. Canon EOS M50: $559,377.95
+  3. Sony WH-1000XM5: $554,419.80
+  4. Microsoft Surface Pro: $529,112.08
+  5. Logitech MX Master 3: $485,643.42
+
+✓ PASSED: Top products sorted correctly
+--------------------------------------------------------------------------------
+ok
+test_total_discount_per_region (test_queries.TestQueries.test_total_discount_per_region)
+Test total discount by region. ...
+--------------------------------------------------------------------------------
+TEST: Total Discount Per Region
+--------------------------------------------------------------------------------
+  • East: $354,692.42
+  • North: $303,672.97
+  • South: $313,137.01
+  • West: $308,819.65
+
+✓ PASSED: Total discounts calculated
+--------------------------------------------------------------------------------
+ok
+test_total_sales_per_month_in_year (test_queries.TestQueries.test_total_sales_per_month_in_year)
+Test monthly sales for specific year. ...
+--------------------------------------------------------------------------------
+TEST: Monthly Sales for 2023
+--------------------------------------------------------------------------------
+  • Jan 2023: $652,942.09
+  • Feb 2023: $524,613.88
+  • Mar 2023: $494,476.00
+  • Apr 2023: $478,014.83
+  • May 2023: $661,552.55
+  • Jun 2023: $528,318.98
+  • Jul 2023: $595,743.59
+  • Aug 2023: $649,169.34
+  • Sep 2023: $573,514.77
+  • Oct 2023: $564,897.15
+  • Nov 2023: $661,400.60
+  • Dec 2023: $622,288.50
+
+✓ PASSED: 12 months analyzed
+--------------------------------------------------------------------------------
+ok
+test_total_sales_per_year (test_queries.TestQueries.test_total_sales_per_year)
+Test total sales by year. ...
+--------------------------------------------------------------------------------
+TEST: Total Sales Per Year
+--------------------------------------------------------------------------------
+  • 2023: $7,006,932.28
+
+✓ PASSED: Yearly sales calculated
+--------------------------------------------------------------------------------
+ok
+test_units_sold_by_product (test_queries.TestQueries.test_units_sold_by_product)
+Test units sold by product. ...
+--------------------------------------------------------------------------------
+TEST: Units Sold Per Product
+--------------------------------------------------------------------------------
+Top 5 Products by Units:
+  • Google Pixel 7: 849 units
+  • Dell XPS 13: 775 units
+  • Canon EOS M50: 766 units
+  • Fitbit Versa: 766 units
+  • Logitech MX Master 3: 760 units
+
+✓ PASSED: 15 products units calculated
+--------------------------------------------------------------------------------
+ok
+
+================================================================================
+   TEST EXECUTION SUMMARY
+================================================================================
+  Total Records Tested: 1,000
+  All Functional Programming Tests: PASSED ✓
+================================================================================
